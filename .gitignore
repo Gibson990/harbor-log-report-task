@@ -1,0 +1,8 @@
+cat > .gitignore << 'EOF'
+jobs/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.DS_Store
+EOF
